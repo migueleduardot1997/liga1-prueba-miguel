@@ -1,5 +1,5 @@
 {
-  "actualizado": "9 dic 2026, 11:24 a.m.",
+  "actualizado": "10 dic 2026, 1:45 a.m.",
   "acumulado": [
     {
       "eq": "Sport Huancayo",
@@ -258,12 +258,12 @@
   ],
   "partidos": [
     {
-      "dia": "Martes 8 de diciembre",
+      "dia": "Domingo 13 de diciembre",
       "juegos": [
         {
-          "l": "Universitario",
-          "v": "Alianza Lima",
-          "m": "0 - 1"
+          "l": "Alianza Lima",
+          "v": "Universitario",
+          "h": "5:00 p.m."
         }
       ]
     }
